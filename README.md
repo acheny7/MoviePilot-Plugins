@@ -18,7 +18,7 @@ https://github.com/acheny7/MoviePilot-Plugins
 | --- | --- | --- | --- |
 | `PtlgsLottery` | PTLGS幸运转盘 | 1.2.0 | 自动执行 PTLGS 幸运大转盘，支持暂停、定时和抽奖记录 |
 | `moyusign` | 摸鱼论坛签到 | 1.0.0 | 自动完成摸鱼论坛每日签到，支持自动重试 |
-| `shaobingsign` | LINUX SB 论坛签到 | 1.0.0 | 自动完成 LINUX SB 每日签到，支持代理与自动重试 |
+| `shaobingsign` | LINUX SB 论坛签到 | 1.0.2 | 自动完成 LINUX SB 每日签到，支持代理与自动重试 |
 
 ## 使用前提
 
@@ -49,13 +49,26 @@ https://github.com/acheny7/MoviePilot-Plugins
 - 站点自动签到和幸运转盘属于真实账号操作，请先确认账号授权、站点规则和可用额度。
 - 插件执行结果以目标站点实际返回状态为准；网络超时不代表操作一定没有发生，遇到异常时请先检查站点状态再重试。
 
+## 版本兼容
+
+- MoviePilot v2：使用 `package.v2.json` 清单，插件源码位于 `plugins.v2/`。
+- MoviePilot v3：使用 `package.v3.json` 清单，插件源码位于 `plugins.v3/`，要求主程序版本 `>=3.0.0,<4`。
+
 ## 目录结构
 
 ```text
 MoviePilot-Plugins/
 ├── package.v2.json
+├── package.v3.json
 ├── README.md
-└── plugins.v2/
+├── plugins.v2/
+│   ├── moyusign/
+│   │   └── __init__.py
+│   ├── ptlgslottery/
+│   │   └── __init__.py
+│   └── shaobingsign/
+│       └── __init__.py
+└── plugins.v3/
     ├── moyusign/
     │   └── __init__.py
     ├── ptlgslottery/
